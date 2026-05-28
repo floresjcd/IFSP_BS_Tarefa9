@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Venda de Ingresso</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+
+    <div class="container">
+
+      <a class="navbar-brand fw-bold" href="#inicio">
+        🎵 Music Fest 2026
+      </a>
+
+      <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuNavbar">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNavbar">
+
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="#inicio">
+              Início
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#ingressos">
+              Ingressos
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#setores">
+              Setores
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contato">
+              Contato
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <div class="container mt-5">
+
+    <!-- CABEÇALHO -->
+    <div id="inicio" class="text-center mb-4">
+
+      <h1 class="fw-bold">
+        Show Music Fest 2026
+
+        <span class="badge bg-danger">
+          Ingressos Abertos
+        </span>
+      </h1>
+
+      <p class="lead">
+        Garanta já seu ingresso para o maior evento musical do ano!
+      </p>
+
+    </div>
+
+    <!-- CAROUSEL -->
+    <div id="ingressos"
+      class="carousel slide mb-5"
+      data-bs-ride="carousel">
+
+      <!-- Indicadores -->
+      <div class="carousel-indicators">
+
+        <button type="button"
+          data-bs-target="#ingressos"
+          data-bs-slide-to="0"
+          class="active"></button>
+
+        <button type="button"
+          data-bs-target="#ingressos"
+          data-bs-slide-to="1"></button>
+
+        <button type="button"
+          data-bs-target="#ingressos"
+          data-bs-slide-to="2"></button>
+
+      </div>
+
+      <!-- Imagens -->
+      <div class="carousel-inner rounded shadow">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+
+          <img src="./imagens/MaioresArtistasDoMomento.png"
+            class="d-block w-100"
+            alt="Show 1">
+
+          <div class="carousel-caption d-none d-md-block">
+
+            <h5>Grande Abertura</h5>
+
+            <p>
+              Os maiores artistas do momento.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+
+          <img src="./imagens/ConfortoEVisaoPrivilegiada.png"
+            class="d-block w-100"
+            alt="Show 2">
+
+          <div class="carousel-caption d-none d-md-block">
+
+            <h5>Experiência VIP</h5>
+
+            <p>
+              Conforto e visão privilegiada do palco.
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+
+          <img src="./imagens/FestivalInesquecivel.png"
+            class="d-block w-100"
+            alt="Show 3">
+
+          <div class="carousel-caption d-none d-md-block">
+
+            <h5>Festival Inesquecível</h5>
+
+            <p>
+              Uma noite cheia de música e diversão.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Botão anterior -->
+      <button class="carousel-control-prev"
+        type="button"
+        data-bs-target="#ingressos"
+        data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+
+      </button>
+
+      <!-- Botão próximo -->
+      <button class="carousel-control-next"
+        type="button"
+        data-bs-target="#ingressos"
+        data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+
+      </button>
+
+    </div>
+
+    <!-- CARD GROUP -->
+    <div id="setores" class="card-group mb-5">
+
+      <!-- Card Premium -->
+      <div class="card">
+
+        <img src="./imagens/SetorPremium.png"
+          class="card-img-top"
+          alt="Premium">
+
+        <div class="card-body">
+
+          <h5 class="card-title">
+            Setor Premium
+
+            <span class="badge bg-warning text-dark">
+              VIP
+            </span>
+          </h5>
+
+          <p class="card-text">
+            Área exclusiva próxima ao palco
+            com atendimento especial.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Card Pista -->
+      <div class="card">
+
+        <img src="./imagens/SetorPista.png"
+          class="card-img-top"
+          alt="Pista">
+
+        <div class="card-body">
+
+          <h5 class="card-title">
+            Pista
+          </h5>
+
+          <p class="card-text">
+            Curta o show bem perto
+            da energia do público.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Card Arquibancada -->
+      <div class="card">
+
+        <img src="./imagens/SetorArquibancada.png"
+          class="card-img-top"
+          alt="Arquibancada">
+
+        <div class="card-body">
+
+          <h5 class="card-title">
+            Arquibancada
+          </h5>
+
+          <p class="card-text">
+            Excelente visão panorâmica
+            do evento com conforto.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ACCORDION -->
+    <div class="accordion mb-5" id="accordionShow">
+
+      <!-- Item 1 -->
+      <div class="accordion-item">
+
+        <h2 class="accordion-header">
+
+          <button class="accordion-button"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseOne">
+
+            Informações do Evento
+          </button>
+
+        </h2>
+
+        <div id="collapseOne"
+          class="accordion-collapse collapse show"
+          data-bs-parent="#accordionShow">
+
+          <div class="accordion-body">
+
+            O evento acontecerá no dia
+            <strong>20 de dezembro de 2026</strong>,
+            às 20h, na Arena Music Hall.
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Item 2 -->
+      <div class="accordion-item">
+
+        <h2 class="accordion-header">
+
+          <button class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseTwo">
+
+            Setores Disponíveis
+          </button>
+
+        </h2>
+
+        <div id="collapseTwo"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionShow">
+
+          <div class="accordion-body">
+
+            <ul>
+
+              <li>
+                Premium
+                <span class="badge bg-warning text-dark">
+                  VIP
+                </span>
+              </li>
+
+              <li>VIP</li>
+              <li>Pista</li>
+              <li>Arquibancada Superior</li>
+              <li>Arquibancada Inferior</li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Item 3 -->
+      <div class="accordion-item">
+
+        <h2 class="accordion-header">
+
+          <button class="accordion-button collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapseThree">
+
+            Benefícios do Ingresso
+          </button>
+
+        </h2>
+
+        <div id="collapseThree"
+          class="accordion-collapse collapse"
+          data-bs-parent="#accordionShow">
+
+          <div class="accordion-body">
+
+            <ul>
+
+              <li>Crachá personalizado</li>
+              <li>Brinde exclusivo</li>
+              <li>Acesso à área de alimentação</li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <div id="contato" class="card shadow mb-5">
+
+      <div class="card-header bg-success text-white">
+
+        <h4 class="text-center">
+          Cadastro para compra de ingresso
+        </h4>
+
+      </div>
+
+      <div class="card-body">
+
+        <form>
+
+          <!-- Dados -->
+          <h5 class="mb-3">
+
+            Dados do comprador
+
+            <span class="badge bg-primary">
+              Novo
+            </span>
+
+          </h5>
+
+          <!-- Nome -->
+          <div class="form-floating mb-3">
+
+            <input type="text"
+              class="form-control"
+              id="nome"
+              placeholder="Digite seu nome">
+
+            <label for="nome">
+              Nome completo
+            </label>
+
+          </div>
+
+          <!-- Email -->
+          <div class="form-floating mb-3">
+
+            <input type="email"
+              class="form-control"
+              id="email"
+              placeholder="Digite seu e-mail">
+
+            <label for="email">
+              E-mail
+            </label>
+
+          </div>
+
+          <!-- Telefone -->
+          <div class="mb-3">
+
+            <label class="form-label">
+              Telefone
+            </label>
+
+            <div class="input-group">
+
+              <span class="input-group-text">
+                📞
+              </span>
+
+              <input type="tel"
+                class="form-control"
+                placeholder="(00) 00000-0000">
+
+            </div>
+
+          </div>
+
+          <!-- Cor -->
+          <div class="mb-3">
+
+            <label class="form-label">
+
+              Escolha a cor da camiseta
+
+              <span class="badge bg-info text-dark">
+                Brinde
+              </span>
+
+            </label>
+
+            <input type="color"
+              class="form-control form-control-color">
+
+          </div>
+
+          <!-- Setor -->
+          <div class="mb-3">
+
+            <label class="form-label">
+              Setor da arquibancada
+            </label>
+
+            <select class="form-select">
+
+              <option selected disabled>
+                Selecione um setor
+              </option>
+
+              <option>Premium</option>
+              <option>VIP</option>
+              <option>Pista</option>
+              <option>Arquibancada Superior</option>
+              <option>Arquibancada Inferior</option>
+
+            </select>
+
+          </div>
+
+          <!-- Upload -->
+          <div class="mb-3">
+
+            <label class="form-label">
+              Foto para crachá
+            </label>
+
+            <input type="file"
+              class="form-control">
+
+          </div>
+
+          <!-- BOTÕES -->
+          <div class="d-flex gap-2">
+
+            <!-- Salvar -->
+            <button type="submit"
+              class="btn btn-success"
+              data-bs-toggle="popover"
+              data-bs-trigger="hover focus"
+              data-bs-title="Salvar cadastro"
+              data-bs-content="Clique para finalizar a compra do ingresso.">
+
+              Salvar
+            </button>
+
+            <!-- Limpar -->
+            <button type="reset"
+              class="btn btn-secondary"
+              data-bs-toggle="popover"
+              data-bs-trigger="hover focus"
+              data-bs-title="Limpar formulário"
+              data-bs-content="Clique para apagar todos os campos preenchidos.">
+
+              Limpar
+            </button>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Popovers -->
+  <script>
+
+    const popoverTriggerList =
+      document.querySelectorAll('[data-bs-toggle="popover"]')
+
+    const popoverList =
+      [...popoverTriggerList].map(
+        popoverTriggerEl =>
+          new bootstrap.Popover(popoverTriggerEl)
+      )
+
+  </script>
+
+</body>
+
+</html>
